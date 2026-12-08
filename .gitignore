@@ -1,0 +1,3 @@
+*.exe
+/indrava-quickstart-go
+.env
